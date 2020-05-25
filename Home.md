@@ -4,4 +4,4 @@ Welcome to the GoodreadsFullStack wiki!
 [Goodreads Live](https://github.com/Emina288/GoodreadsFullStack/wiki)
 
 * [mvp list](https://github.com/Emina288/GoodreadsFullStack/wiki/mvp-list)
-* [schema](www.google.com)
+* [schema](https://github.com/Emina288/GoodreadsFullStack/wiki/schema)

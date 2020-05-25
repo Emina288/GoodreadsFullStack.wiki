@@ -1,1 +1,1 @@
-# **__**Welcome to the GoodreadsFullStack wiki!
+Welcome to the GoodreadsFullStack wiki!

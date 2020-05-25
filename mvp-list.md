@@ -5,7 +5,7 @@ Goodreads is the site for readers and book recommendations. The mission of Goodr
 ## 1. Hosting on Heroku (06/01/2020, 1 day)
 ## 2. New account creation, login, and guest/demo login (06/02/2020, 2 days)
 * Users can sign up, log in and log out
-* Users can sign in using their Facebook, Twitter, Amazon or Google account
+* Users can sign up using their Facebook, Twitter, Amazon or Google account
 * Users can use some features of the site without logging in, like searching for books, reading reviews, reading quotes
 * Users can not join a group or leave a review or create their own list of books along with some other features of the site without logging in.  
 

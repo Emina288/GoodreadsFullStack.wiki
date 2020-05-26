@@ -1,6 +1,6 @@
 # MVP LIST
 
-Goodreads is the site for readers and book recommendations. The mission of Goodreads is to help people find and share books they love.
+GoodreadsFullStack,a Goodreads clone, is the site for book recommendations. The mission of GoodreadsFullStack is to connect users through the world of books and to make it easier for people to find good reading materials.
 
 ## 1. Hosting on Heroku (06/01/2020, 1 day)
 ## 2. New account creation, login, and guest/demo login (06/02/2020, 2 days)

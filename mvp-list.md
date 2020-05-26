@@ -18,7 +18,7 @@ Goodreads is the site for readers and book recommendations. The mission of Goodr
 * All users are able to see the list of related book to the book they are currently viewing.
 ## 4. Bookshelves (06/08/2020, 1 day)
 * Logged in users will have the ability to create bookshelf where they can add any book they want.
-* Logged in users can have numerous bookshelfs containing numerous different books.
+* Logged in users can have numerous bookshelves containing numerous different books.
 ## 5. Reviews and Ratings (06/09/2020, 2 days)
 * Logged in users will be able to post a review about the book
 * Logged in user will be able to rate a book.

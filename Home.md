@@ -1,6 +1,6 @@
 Welcome to the GoodreadsFullStack wiki!
 
-## Bluebird Design Documents
+## GoodreadsFullStack Design Documents
 [Goodreads Live](https://github.com/Emina288/GoodreadsFullStack/wiki)
 
 * [mvp list](https://github.com/Emina288/GoodreadsFullStack/wiki/mvp-list)

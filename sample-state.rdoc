@@ -5,11 +5,13 @@
         id: 1,
         name: "John",
         email: "john.jonny@yahoo.com",
+        bookshelf_ids: [8] 
       },
       2: {
         id: 2,
         name: "Anna Smith",
-        email: "annys@yahoo.com",  
+        email: "annys@yahoo.com",
+        bookshelf_ids: [9, 10]   
       },
       3: {
         id: 3,
@@ -24,7 +26,7 @@
          description: "Caitlyn Sullivan, a daughter of Hollywood royalty, was already a star at ten,but still loved to 
                        play hide-and-seek with her cousins at the family home in Big Sur. It was during one of those games 
                        that she disappeared.",
-         author_id: 4, 
+         author_id: 79, 
       },
       2: {
         id: 2,
@@ -32,7 +34,7 @@
         description: "After years of throwing make-believe weddings in the backyard, flowers, photography, desserts, and 
                      details are what these women do best: a guaranteed perfect, beautiful day full of memories to last 
                      the rest of your life.",
-        author_id: 4, 
+        author_id: 79, 
       }
       3: {
         id: 3,
@@ -42,7 +44,7 @@
                     utter lack of compunction about bending the truth. But following a barroom brawl in Victoria, Texas, 
                     Simon finds himself conscripted, however belatedly, into the Confederate Army. Luckily his talent with 
                     a fiddle gets him a comparatively easy position in a regimental band.",
-        author_id: 5 
+        author_id: 78, 
      }
     },
     bookshelves: {
@@ -92,6 +94,7 @@
         bio: "Paulette Jiles is an American poet and novelist. Born in Salem, Missouri, she was educated at the 
                 University of Missouri with a degree in Romance Lanugages. Jiles lives in the Texas Hill Country on a 
                 small ranch.",
+        book_ids: [4],
       },
       79: {
         id: 79,
@@ -99,6 +102,7 @@
         bio: "Nora Roberts is the #1 New York Times bestselling author of more than 200 novels, including Come Sundown, 
                 The Obsession, The Liar, and coming in December 2017, Year One -- the first book in The Chronicles of The 
                 One.",
+        book_ids: [3,2],
       },
       80: {
         id: 80,

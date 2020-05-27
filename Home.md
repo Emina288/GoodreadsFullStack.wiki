@@ -5,3 +5,4 @@ Welcome to the GoodreadsFullStack wiki!
 
 * [mvp list](https://github.com/Emina288/GoodreadsFullStack/wiki/mvp-list)
 * [schema](https://github.com/Emina288/GoodreadsFullStack/wiki/schema)
+* [sample state](https://github.com/Emina288/GoodreadsFullStack/wiki/sample-state)

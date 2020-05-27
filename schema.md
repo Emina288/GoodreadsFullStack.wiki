@@ -60,7 +60,7 @@
 |   	name|   string	|   not null, indexed	|
 |   	bio|   text 	|   not null	|
 
-books_and_users 
+_## books_and_users _
 
 |   column name	|   date type 	|   details	|
 |---	|---	|---	|

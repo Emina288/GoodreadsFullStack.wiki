@@ -1,10 +1,6 @@
 { 
-### entities: {
-   users: {
-
-
-***
-
+   ### entities: {
+   #### users: {
       1: {
         id: 1,
         name: "John",
@@ -21,7 +17,7 @@
         email: "jonese@yahoo.com",
       }
     },
-    books: {
+    #### books: {
       1: {
         id: 1,
         title: "Hideaway",
@@ -38,7 +34,7 @@
                      the rest of your life.",
         author_id: 4, 
       }
-     3: {
+      3: {
        id: 3,
        title: "Simon the Fiddler", 
        description: "In March 1865, the long and bitter War between the States is winding down. Till now, twenty-three- 
@@ -49,24 +45,24 @@
        author_id: 5 
      }
    },
-    bookshelves: {
-         8: {
+    #### bookshelves: {
+        8: {
          id: 8
          title: "Sad",
          user_id: 1,
         },
-          9: {
+         9: {
           id: 9
           title: "Romantic",
           user_id: 2,
          },
-          10: {
+         10: {
           id: 10
           title: "Mysterious",
           user_id: 2,
          }
    },
-   reviews_and_ratings: {
+   #### reviews_and_ratings: {
           15: {
             id: 15,
             book_id: 1,
@@ -74,14 +70,14 @@
             body: "The best book I have read in years, it keep mine attending all the way!",
             rating: 5,
           },
-           16: {
+          16: {
             id: 16,
             book_id: 3, 
             user_id: 2,
             body: "I was expecting so much more, it's really unlike her."
             rating: 2,
           },
-            17: {
+           17: {
             id: 17,
             book_id: 2, 
             user_id: 3,
@@ -90,7 +86,7 @@
           }
    },
 
-   authors: {
+   #### authors: {
          78: {
            id: 78,
            name: Paulette Jiles,
@@ -114,12 +110,13 @@
           }
    }
 },
-  ui: {
+ ###  ui: {
     loading: true
   },
-  errors: {
-    
+ ###  errors: {
+          loggin: ["Sorry, that email or password isn't right. You can reset your password."]
   },
-  session: 
+  ### session:
+           session: { currentUser: 1 }
 }
 

@@ -5,18 +5,27 @@
         id: 1,
         name: "John",
         email: "john.jonny@yahoo.com",
-        bookshelfIds: [8] 
+        bookshelfIds: [8]
+        read: [76],
+        currentlyReading: [],
+        willRead: [77, 78], 
       },
       2: {
         id: 2,
         name: "Anna Smith",
         email: "annys@yahoo.com",
-        bookshelfIds: [9, 10]   
+        bookshelfIds: [9, 10],
+        read: [],
+        currentlyReading: [76],
+        willRead: [77, 78],  
       },
       3: {
         id: 3,
         name: "Emily Jones",
         email: "jonese@yahoo.com",
+        read: [76, 78],
+        currentlyReading: [77],
+        willRead: [],
         }
       },
       books: {

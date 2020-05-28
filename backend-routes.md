@@ -32,7 +32,18 @@
 
 *     GET /api/books/:id/reviews_and_ratings - to get all the reviews and ratings for a specific book
 *     POST /api/books/:id/reviews_and_ratings - to create a review for a specified book
-*     DELETE /api/books/:id/reviews_and_ratings - to delete a review of a current user on a specific book 
+*     DELETE /api/books/:id/reviews_and_ratings - to delete a review of a current user on a specific book
+
+### **`authors`**
+
+*     GET /api/authors/:id - to get an author 
+
+### **`books_in_bookshelves`** 
+
+*     POST /api/books_in_bookshelves - adds a book in a bookshelf 
+*     DELETE /api/books_in_bookshelves - deletes a book from a bookshelf
+
+ 
 
 
 

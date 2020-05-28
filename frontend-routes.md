@@ -24,8 +24,6 @@ The following routes, defined in App, will render components between NavBar and 
     * ReviewAndRatingIndex
 * /reviewsAndRatings/new
     * ReviewAndRatingForm
-* /books/:id/authorId 
-    * AuthorShow 
 * /books/:bookId 
     * BookShow
 * /reviewsAndRatings/delete

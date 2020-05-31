@@ -18,14 +18,10 @@ The following routes, defined in App, will render components between NavBar and 
     *  SessionForm
 * /search 
     *  BookIndex 
-* /books/:bookId/reviews
-    * ReviewIndex
-* /books/:bookId/reviews/new
-    * ReviewForm
-* /books/:bookId/reviews/delete
-    * ReviewForm
 * /books/:bookId 
     * BookShow
+       * ReviewIndex
+       * ReviewForm
 * /users/:userId/bookshelves 
     * BookshelfIndex
        * BookIndex

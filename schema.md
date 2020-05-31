@@ -40,7 +40,7 @@
 | book_id| integer  	| not null, foreign key  |
 |   bookshelf_id	|   integer	| 	not null, foreign key|
 
-## _reviews_and_ratings_
+## _reviews_
 
 |   column name	|   date type 	|   details	|
 |---	|---	|---	|

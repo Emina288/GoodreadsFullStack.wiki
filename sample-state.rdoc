@@ -79,7 +79,7 @@
         bookIds: [77],
       } 
     },
-    reviewsAndRatings: {
+    reviews: {
       15: {
         id: 15,
         bookId: 1,

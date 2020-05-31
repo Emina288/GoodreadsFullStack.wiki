@@ -20,14 +20,14 @@ The following routes, defined in App, will render components between NavBar and 
     *  BookIndex 
 * /bookshelves/new 
     * BookshelfForm 
-* /books/:bookId/reviewsAndRatings
-    * ReviewAndRatingIndex
-* /reviewsAndRatings/new
-    * ReviewAndRatingForm
+* /books/:bookId/reviews
+    * ReviewIndex
+* /reviews/new
+    * ReviewForm
 * /books/:bookId 
     * BookShow
-* /reviewsAndRatings/delete
-    * ReviewAndRatingForm
+* /reviews/delete
+    * ReviewForm
 * /users/:userId/bookshelves 
     * BookshelfIndex
 * /bookshelves/:bookshelvesId/books 

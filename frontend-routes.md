@@ -22,14 +22,12 @@ The following routes, defined in App, will render components between NavBar and 
     * BookshelfForm 
 * /books/:bookId/reviews
     * ReviewIndex
-* /reviews/new
+* /books/:bookId/reviews/new
+    * ReviewForm
+* /books/:bookId/reviews/delete
     * ReviewForm
 * /books/:bookId 
     * BookShow
-        * Reviews
-        * ReviewForm
-* /reviews/delete
-    * ReviewForm
 * /users/:userId/bookshelves 
     * BookshelfIndex
 * /bookshelves/:bookshelvesId/books 

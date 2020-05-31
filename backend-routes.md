@@ -20,6 +20,8 @@
 
 *     GET /api/books/:id - to return a single book
 *     GET /api/books - to return all books
+*     POST /api/books/:book_id/bookshelves - to add a book in a bookshelf 
+*     DELETE /api/books/:book_id/bookshelves - to delete a book from a bookshelf
 
 ### **`bookshelves `** 
 
@@ -38,10 +40,7 @@
 
 *     GET /api/authors/:id - to get an author 
 
-### **`books_in_bookshelves`** 
 
-*     POST /api/books_in_bookshelves - to add a book in a bookshelf 
-*     DELETE /api/books_in_bookshelves - to delete a book from a bookshelf
 
  
 

@@ -18,8 +18,6 @@ The following routes, defined in App, will render components between NavBar and 
     *  SessionForm
 * /search 
     *  BookIndex 
-* /bookshelves/new 
-    * BookshelfForm 
 * /books/:bookId/reviews
     * ReviewIndex
 * /books/:bookId/reviews/new
@@ -30,8 +28,8 @@ The following routes, defined in App, will render components between NavBar and 
     * BookShow
 * /users/:userId/bookshelves 
     * BookshelfIndex
-* /bookshelves/:bookshelvesId/books 
-    * BookIndex
+       * BookIndex
+       * BookshelfForm
 * /books/:bookId/author 
     * AuthorShow 
  

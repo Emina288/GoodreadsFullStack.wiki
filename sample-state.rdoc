@@ -134,8 +134,7 @@
  errors: {
      loggin: ["Sorry, that email or password isn't right. You can reset your password."] 
  },
- session:
-     session: { currentUser: 1 }
+ session: { currentUser: 1 }
 }
 
 

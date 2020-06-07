@@ -23,7 +23,7 @@
 |   author_id	|   integer	|   not null, indexed	|
 |   description	|   string	|   not null	|
 |   book_url	|   string	|  null allowed|
-|   description 	|   string	| 	null allow|
+
 
 ## _bookshelves_
 

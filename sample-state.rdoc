@@ -36,7 +36,8 @@
                        play hide-and-seek with her cousins at the family home in Big Sur. It was during one of those games 
                        that she disappeared.",
          authorId: 79,
-         isbn: 1234567891012, 
+         isbn: 1234567891012,
+         bookshelvesIds: [] 
       },
       2: {
         id: 2,

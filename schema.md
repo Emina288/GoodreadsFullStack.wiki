@@ -22,6 +22,8 @@
 |   isbn	|   integer	|  not null, indexed, unique 	|
 |   author_id	|   integer	|   not null, indexed	|
 |   description	|   string	|   not null	|
+|   book_url	|   string	|  null allowed|
+|   description 	|   string	| 	null allow|
 
 ## _bookshelves_
 
@@ -39,6 +41,7 @@
 |   id	|   integer	|   	not null, primary key|
 | book_id| integer  	| not null, foreign key  |
 |   bookshelf_id	|   integer	| 	not null, foreign key|
+
 
 ## _reviews_
 

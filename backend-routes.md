@@ -26,6 +26,7 @@
 ### **`bookshelves `** 
 
 *     GET /api/bookshelves/:id - returns a single bookshelf 
+*     GET /api/bookshelves/:id/ - returns all books from a single bookshelf
 *     GET /api/bookshelves - returns all bookshelves of a current user
 *     DELETE /api/bookshelves - to delete a bookshelf
 *     POST /api/bookshelves - to create a bookshelf 
